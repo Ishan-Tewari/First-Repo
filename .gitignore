@@ -1,0 +1,10 @@
+# Java compiled output
+*.class
+*.jar
+*.war
+*.ear
+
+# Build directories
+out/
+build/
+target/
